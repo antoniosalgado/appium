@@ -1,0 +1,3 @@
+Appium-Python-Client
+nltk
+opencv-python-headless
