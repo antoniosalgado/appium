@@ -1,0 +1,18 @@
+{
+  "name": "opium-tests",
+  "version": "1.0.0",
+  "description": "Cross-platform mobile automation framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "appium": "^3.1.1"
+  },
+  "devDependencies": {
+    "@appium/images-plugin": "^4.0.3",
+    "appium-uiautomator2-driver": "^6.2.1"
+  }
+}
